@@ -1,0 +1,8 @@
+{
+  "name": "Cyano Chem - Premium Industrial Dyes",
+  "description": "World-class premium industrial chemical manufacturing website for Cyano Chem, specializing in Direct, Reactive, and Acid dyes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

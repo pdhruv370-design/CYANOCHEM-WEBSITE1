@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-brand-primary: #0a0a0a;
+  --color-brand-secondary: #1a1a1a;
+  --color-accent-dye: #ff3366; /* Example dye accent */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-primary text-white font-sans antialiased selection:bg-accent-dye selection:text-white;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400;
+  }
+  .shadow-glow {
+    box-shadow: 0 0 20px rgba(255, 51, 102, 0.2);
+  }
+  .shadow-glow-strong {
+    box-shadow: 0 0 30px rgba(255, 51, 102, 0.4);
+  }
+}
+
